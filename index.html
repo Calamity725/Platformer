@@ -33,7 +33,7 @@
 			window.THREE = THREE; // Used by APP Scripts.
 
 			var loader = new THREE.FileLoader();
-			loader.load( 'app.json', async function ( text ) {
+			loader.load( 'app2.json', async function ( text ) {
 
 				var player = new APP.Player();
 				await player.load( JSON.parse( text ) );
