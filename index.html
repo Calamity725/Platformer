@@ -31,11 +31,11 @@
 			import { APP } from './js/app.js';
 
 			window.THREE = THREE; // Used by APP Scripts.
-
+			
+			var loader = new THREE.FileLoader();
 			var params = new URLSearchParams( window.location.search );
 			var levelNum = params.get( 'level' ) || '1';
 			var levelFile = 'level' + levelNum + '.json';
-			var loader = new THREE.FileLoader();
 
 			loader.load( levelFile, async function ( text ) {
 
